@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
+import Header from "@/components/Header";
 
 // 나눔스퀘어 폰트 (프로젝트 안의 파일에서 불러오기)
 const nanumSquare = localFont({
@@ -22,7 +23,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ko">
-      <body className={nanumSquare.className}>{children}</body>
+      <body className={nanumSquare.className}>
+        <Header />
+        {children}
+      </body>
     </html>
   );
 }
