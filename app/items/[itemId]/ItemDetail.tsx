@@ -130,11 +130,11 @@ export default function ItemDetail() {
         </div>
       </div>
 
-      {/* 버튼 */}
-      <div className="mt-6 flex justify-end gap-4">
+      {/* 버튼 (넓은 화면: 오른쪽 / 좁은 화면: 가운데) */}
+      <div className="mt-6 flex justify-center gap-4 lg:justify-end">
         <button
           onClick={handleSave}
-          className={`rounded-full border-2 border-slate-900 px-6 py-3 font-bold ${
+          className={`rounded-full border-2 border-slate-900 px-6 py-3 font-bold shadow-[4px_4px_0_0_#0f172a] ${
             isCompleted ? "bg-lime-300" : "bg-slate-200"
           }`}
         >
@@ -142,7 +142,7 @@ export default function ItemDetail() {
         </button>
         <button
           onClick={handleDelete}
-          className="rounded-full border-2 border-slate-900 bg-rose-500 px-6 py-3 font-bold text-white"
+          className="rounded-full border-2 border-slate-900 bg-rose-500 px-6 py-3 font-bold text-white shadow-[4px_4px_0_0_#0f172a]"
         >
           ✕ 삭제하기
         </button>
