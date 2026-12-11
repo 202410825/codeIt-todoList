@@ -17,7 +17,7 @@ Next.js와 TypeScript로 구현한 할 일 관리 웹 서비스입니다. 할 �
 - Next.js
 - TypeScript
 - React
-- CSS (프로젝트의 스타일링 방식에 맞게 적용)
+- Tailwind CSS
 - Todo List REST API
 
 ## 프로젝트 실행 방법
@@ -101,7 +101,7 @@ NEXT_PUBLIC_API_BASE_URL=https://assignment-todolist-api.vercel.app/api
 배포 링크:
 
 ```text
-배포 후 추가 예정
+https://code-it-todo-list-zeta.vercel.app/
 ```
 
 ## 디자인 시안
@@ -110,14 +110,14 @@ NEXT_PUBLIC_API_BASE_URL=https://assignment-todolist-api.vercel.app/api
 
 ## 과제 체크리스트
 
-- [ ] 컬러 시스템 적용
-- [ ] 재사용 가능한 공용 컴포넌트 구성
-- [ ] 모바일 레이아웃 구현
-- [ ] 태블릿 레이아웃 구현
-- [ ] 데스크탑 레이아웃 구현
-- [ ] 할 일 목록 조회 및 분류
-- [ ] 할 일 추가
-- [ ] 진행/완료 상태 변경
-- [ ] 할 일 이름, 상태, 메모 및 이미지 수정
-- [ ] 할 일 삭제
-- [ ] 배포 및 외부 접근 확인
+- [x] 컬러 시스템 적용
+- [x] 재사용 가능한 공용 컴포넌트 구성
+- [x] 모바일 레이아웃 구현
+- [x] 태블릿 레이아웃 구현
+- [x] 데스크탑 레이아웃 구현
+- [x] 할 일 목록 조회 및 분류
+- [x] 할 일 추가
+- [x] 진행/완료 상태 변경
+- [x] 할 일 이름, 상태, 메모 및 이미지 수정
+- [x] 할 일 삭제
+- [x] 배포 및 외부 접근 확인
