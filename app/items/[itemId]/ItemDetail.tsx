@@ -39,11 +39,9 @@ export default function ItemDetail() {
     e.target.value = ""; // 같은 파일을 다시 골라도 작동하도록 초기화
     if (!file) return;
 
-    // 파일 이름은 영어(숫자, 공백, . - _ 포함)로만
-    if (!/^[a-zA-Z0-9 ._-]+$/.test(file.name)) {
-      alert("이미지 파일 이름은 영어로만 이루어져야 해요.");
-      return;
-    }
+    // 파일 이름은 영어(숫자, . - _ 포함)로만, 띄어쓰기 없이
+    if (!/^[a-zA-Z0-9._-]+$/.test(file.name)) {
+      alert("이미지 파일 이름은 띄어쓰기 없이 영어로만 이루어져야 해요.");
     // 파일 크기는 5MB 이하
     if (file.size > MAX_IMAGE_SIZE) {
       alert("5MB 이하의 이미지만 올릴 수 있어요.");
